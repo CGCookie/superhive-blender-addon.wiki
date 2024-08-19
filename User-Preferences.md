@@ -3,7 +3,8 @@ The addon preferences are used for setting default values that will apply to any
 These metedata defaults will show when an asset is selected in the asset library, in the asset data tab (visible in the N toolshelf of the asset browser).
 
 ﻿
-![image](https://github.com/user-attachments/assets/42e9f488-bfe6-4b68-9a04-6fad5647c7e1)
+![2024-08-09_13-19-02](https://github.com/user-attachments/assets/09b99cd8-099e-4868-87b6-5b8f67f643e1)
+
 
 1. This is the Author name that will appear on assets
 1. This is the default license. Options are:
@@ -13,13 +14,15 @@ These metedata defaults will show when an asset is selected in the asset library
 1. Custom License (custom license. Will require custom license file to be bundled with the library)
 1. Master asset library location, where all your asset libraries will be created and stored for easy management
 
-![image](https://github.com/user-attachments/assets/91dea161-107a-4f4b-9aa2-5456be94e300)
+![2024-08-12_21-41-27](https://github.com/user-attachments/assets/3abeb88b-a01d-4f42-aa9a-406f824d9059)
+
 
 The "Blender versions" section is for when you want to run assetization in a specific Blender version. For example, you have a nodegroup that requires Blender 4.2 to work. You would use that version to run the assetization.
 
 This is also here so assets can be tagged (in the future) with the Blender version they are compatible in, so that users can see which assets work in which versions of Blender.
 
-![image](https://github.com/user-attachments/assets/d6dd688c-3c19-40ec-8a2e-95eb1a0f687c)
+![2024-08-12_21-41-27](https://github.com/user-attachments/assets/42539063-6c1f-44f2-953e-f34b63a7d53b)
+
 
 Icon Rendering defaults can be chosen here.
 By default, Cycles is the chosen render engine. This is the most performant in testing (unsure why Eevee and Material are slower) and is advised to be left as default. All icons render at 256x256 resolution (this cannot be changed for now)
