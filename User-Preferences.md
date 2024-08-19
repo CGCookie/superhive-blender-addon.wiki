@@ -1,4 +1,4 @@
-# Preferences Basics
+# Understanding the Preferences
 The addon preferences are used for setting default values that will apply to any assets you create (Assetize) for asset libraries.
 These metedata defaults will show when an asset is selected in the asset library, in the asset data tab (visible in the N toolshelf of the asset browser).
 
