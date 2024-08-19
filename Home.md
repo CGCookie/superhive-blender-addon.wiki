@@ -14,5 +14,8 @@ This is a tool intended to be used by creators on [Superhive market](https://ble
 * [Installation](https://github.com/CGCookie/superhive-blender-addon/wiki/Installation)
 * [Preferences](https://github.com/CGCookie/superhive-blender-addon/wiki/User-Preferences)
 * [Using BKeeper](https://github.com/CGCookie/superhive-blender-addon/wiki/Using-BKeeper)
+* [T-Panel Options](https://github.com/CGCookie/superhive-blender-addon/wiki/5.-T%E2%80%90Panel-Functions)
+* [Right-Click context options] WIP
+* [Asset information panel] WIP
 
 
