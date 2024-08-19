@@ -15,7 +15,7 @@ Once enabled, you will be able to run all the functions of BKeeper; allowing you
 
 ![2024-08-12_21-51-43](https://github.com/user-attachments/assets/1b784292-5e2e-4c75-8e7a-77d03121207e)
 
-### Core Functions
+### T-Panel Functions
 
 * Add Catgories to Library
 * Remove Empty Catalogs
