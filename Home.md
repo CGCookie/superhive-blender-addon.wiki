@@ -17,6 +17,6 @@ This is a tool intended to be used by creators on [Superhive market](https://ble
 * [T-Panel Options](https://github.com/CGCookie/superhive-blender-addon/wiki/4.-T%E2%80%90Panel-Functions)
 * [Right-Click context options] WIP
 * [Asset information panel] WIP
-* [Import methods]https://github.com/CGCookie/superhive-blender-addon/wiki/5.-Import-methods)
+* [Import methods](https://github.com/CGCookie/superhive-blender-addon/wiki/5.-Import-methods)
 
 
